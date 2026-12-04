@@ -1,0 +1,3 @@
+dataset,selected_k,mean_accuracy,std_accuracy,mean_classification_error,std_classification_error,selection_rule,representation,test_set_used
+digits,5,0.9874661246612467,0.008396894021923914,0.012533875338753386,0.008396894021923914,lowest mean CV error; smaller k breaks exact ties,raw features,False
+breast_cancer,5,0.9406593406593406,0.0166656603165968,0.05934065934065933,0.0166656603165968,lowest mean CV error; smaller k breaks exact ties,raw features,False
