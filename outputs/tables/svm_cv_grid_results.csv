@@ -1,0 +1,123 @@
+dataset,kernel,params,mean_cv_macro_f1,std_cv_macro_f1,rank_cv_macro_f1
+Digits,linear,"{""svc__C"": 0.01, ""svc__kernel"": ""linear""}",0.9699581537943928,0.01345521396609183,5
+Digits,linear,"{""svc__C"": 0.1, ""svc__kernel"": ""linear""}",0.979712355264159,0.003936725533180097,1
+Digits,linear,"{""svc__C"": 1, ""svc__kernel"": ""linear""}",0.9768723562994689,0.00719553984448869,2
+Digits,linear,"{""svc__C"": 10, ""svc__kernel"": ""linear""}",0.9768723562994689,0.00719553984448869,2
+Digits,linear,"{""svc__C"": 100, ""svc__kernel"": ""linear""}",0.9768723562994689,0.00719553984448869,2
+Digits,polynomial,"{""svc__C"": 0.1, ""svc__degree"": 2, ""svc__gamma"": ""scale"", ""svc__kernel"": ""poly""}",0.8428649251553967,0.018708424324465203,19
+Digits,polynomial,"{""svc__C"": 0.1, ""svc__degree"": 2, ""svc__gamma"": 0.001, ""svc__kernel"": ""poly""}",0.03380424113570126,0.030928417887496003,31
+Digits,polynomial,"{""svc__C"": 0.1, ""svc__degree"": 2, ""svc__gamma"": 0.01, ""svc__kernel"": ""poly""}",0.556689817617221,0.041628194251692535,23
+Digits,polynomial,"{""svc__C"": 0.1, ""svc__degree"": 2, ""svc__gamma"": 0.1, ""svc__kernel"": ""poly""}",0.981892773046272,0.0033162792093366466,8
+Digits,polynomial,"{""svc__C"": 0.1, ""svc__degree"": 3, ""svc__gamma"": ""scale"", ""svc__kernel"": ""poly""}",0.6810521436720588,0.06789483366662415,22
+Digits,polynomial,"{""svc__C"": 0.1, ""svc__degree"": 3, ""svc__gamma"": 0.001, ""svc__kernel"": ""poly""}",0.02212810803341069,0.007576244093242679,33
+Digits,polynomial,"{""svc__C"": 0.1, ""svc__degree"": 3, ""svc__gamma"": 0.01, ""svc__kernel"": ""poly""}",0.11459958824096272,0.012204244338336147,27
+Digits,polynomial,"{""svc__C"": 0.1, ""svc__degree"": 3, ""svc__gamma"": 0.1, ""svc__kernel"": ""poly""}",0.9833399785466133,0.007972263508883921,1
+Digits,polynomial,"{""svc__C"": 0.1, ""svc__degree"": 4, ""svc__gamma"": ""scale"", ""svc__kernel"": ""poly""}",0.43874864190352847,0.03730438740459616,26
+Digits,polynomial,"{""svc__C"": 0.1, ""svc__degree"": 4, ""svc__gamma"": 0.001, ""svc__kernel"": ""poly""}",0.02212810803341069,0.007576244093242679,33
+Digits,polynomial,"{""svc__C"": 0.1, ""svc__degree"": 4, ""svc__gamma"": 0.01, ""svc__kernel"": ""poly""}",0.075614172813854,0.010722093028505618,28
+Digits,polynomial,"{""svc__C"": 0.1, ""svc__degree"": 4, ""svc__gamma"": 0.1, ""svc__kernel"": ""poly""}",0.9670422051971107,0.00878916270688914,12
+Digits,polynomial,"{""svc__C"": 1, ""svc__degree"": 2, ""svc__gamma"": ""scale"", ""svc__kernel"": ""poly""}",0.9798012086369413,0.011112216198382317,10
+Digits,polynomial,"{""svc__C"": 1, ""svc__degree"": 2, ""svc__gamma"": 0.001, ""svc__kernel"": ""poly""}",0.040304413372679745,0.03020503451383634,29
+Digits,polynomial,"{""svc__C"": 1, ""svc__degree"": 2, ""svc__gamma"": 0.01, ""svc__kernel"": ""poly""}",0.9461574043910002,0.019742858286108604,17
+Digits,polynomial,"{""svc__C"": 1, ""svc__degree"": 2, ""svc__gamma"": 0.1, ""svc__kernel"": ""poly""}",0.9819150432497625,0.005042447724971121,5
+Digits,polynomial,"{""svc__C"": 1, ""svc__degree"": 3, ""svc__gamma"": ""scale"", ""svc__kernel"": ""poly""}",0.9508977625900696,0.016845283316841524,16
+Digits,polynomial,"{""svc__C"": 1, ""svc__degree"": 3, ""svc__gamma"": 0.001, ""svc__kernel"": ""poly""}",0.02202336141787286,0.007337770222918915,35
+Digits,polynomial,"{""svc__C"": 1, ""svc__degree"": 3, ""svc__gamma"": 0.01, ""svc__kernel"": ""poly""}",0.8040027682031452,0.018093734058899195,21
+Digits,polynomial,"{""svc__C"": 1, ""svc__degree"": 3, ""svc__gamma"": 0.1, ""svc__kernel"": ""poly""}",0.9833399785466133,0.007972263508883921,1
+Digits,polynomial,"{""svc__C"": 1, ""svc__degree"": 4, ""svc__gamma"": ""scale"", ""svc__kernel"": ""poly""}",0.8290655086793028,0.02258697046257664,20
+Digits,polynomial,"{""svc__C"": 1, ""svc__degree"": 4, ""svc__gamma"": 0.001, ""svc__kernel"": ""poly""}",0.02202336141787286,0.007337770222918915,35
+Digits,polynomial,"{""svc__C"": 1, ""svc__degree"": 4, ""svc__gamma"": 0.01, ""svc__kernel"": ""poly""}",0.4964704175624625,0.03994179321453917,25
+Digits,polynomial,"{""svc__C"": 1, ""svc__degree"": 4, ""svc__gamma"": 0.1, ""svc__kernel"": ""poly""}",0.9670422051971107,0.00878916270688914,12
+Digits,polynomial,"{""svc__C"": 10, ""svc__degree"": 2, ""svc__gamma"": ""scale"", ""svc__kernel"": ""poly""}",0.9819150432497625,0.005042447724971121,5
+Digits,polynomial,"{""svc__C"": 10, ""svc__degree"": 2, ""svc__gamma"": 0.001, ""svc__kernel"": ""poly""}",0.556689817617221,0.041628194251692535,23
+Digits,polynomial,"{""svc__C"": 10, ""svc__degree"": 2, ""svc__gamma"": 0.01, ""svc__kernel"": ""poly""}",0.981892773046272,0.0033162792093366466,8
+Digits,polynomial,"{""svc__C"": 10, ""svc__degree"": 2, ""svc__gamma"": 0.1, ""svc__kernel"": ""poly""}",0.9819150432497625,0.005042447724971121,5
+Digits,polynomial,"{""svc__C"": 10, ""svc__degree"": 3, ""svc__gamma"": ""scale"", ""svc__kernel"": ""poly""}",0.9826808625314071,0.009181032682803375,4
+Digits,polynomial,"{""svc__C"": 10, ""svc__degree"": 3, ""svc__gamma"": 0.001, ""svc__kernel"": ""poly""}",0.03390865022114556,0.013210840695932632,30
+Digits,polynomial,"{""svc__C"": 10, ""svc__degree"": 3, ""svc__gamma"": 0.01, ""svc__kernel"": ""poly""}",0.9712052053964818,0.011720282825100034,11
+Digits,polynomial,"{""svc__C"": 10, ""svc__degree"": 3, ""svc__gamma"": 0.1, ""svc__kernel"": ""poly""}",0.9833399785466133,0.007972263508883921,1
+Digits,polynomial,"{""svc__C"": 10, ""svc__degree"": 4, ""svc__gamma"": ""scale"", ""svc__kernel"": ""poly""}",0.9625681172338811,0.011921757665576103,15
+Digits,polynomial,"{""svc__C"": 10, ""svc__degree"": 4, ""svc__gamma"": 0.001, ""svc__kernel"": ""poly""}",0.028588429155760386,0.010363748055517069,32
+Digits,polynomial,"{""svc__C"": 10, ""svc__degree"": 4, ""svc__gamma"": 0.01, ""svc__kernel"": ""poly""}",0.8633839927577419,0.01731306209648313,18
+Digits,polynomial,"{""svc__C"": 10, ""svc__degree"": 4, ""svc__gamma"": 0.1, ""svc__kernel"": ""poly""}",0.9670422051971107,0.00878916270688914,12
+Digits,RBF,"{""svc__C"": 0.1, ""svc__gamma"": ""scale"", ""svc__kernel"": ""rbf""}",0.9260752939975679,0.017714653066391493,13
+Digits,RBF,"{""svc__C"": 0.1, ""svc__gamma"": 0.001, ""svc__kernel"": ""rbf""}",0.44958274594085246,0.024272694836429298,15
+Digits,RBF,"{""svc__C"": 0.1, ""svc__gamma"": 0.01, ""svc__kernel"": ""rbf""}",0.9258567751570798,0.01425003044494126,14
+Digits,RBF,"{""svc__C"": 0.1, ""svc__gamma"": 0.1, ""svc__kernel"": ""rbf""}",0.3422943259118963,0.03746875988176511,16
+Digits,RBF,"{""svc__C"": 0.1, ""svc__gamma"": 1, ""svc__kernel"": ""rbf""}",0.02457180464563765,0.009498551138023439,20
+Digits,RBF,"{""svc__C"": 1, ""svc__gamma"": ""scale"", ""svc__kernel"": ""rbf""}",0.9812108421021921,0.005937634882793934,1
+Digits,RBF,"{""svc__C"": 1, ""svc__gamma"": 0.001, ""svc__kernel"": ""rbf""}",0.9442184306301804,0.007900624701280074,9
+Digits,RBF,"{""svc__C"": 1, ""svc__gamma"": 0.01, ""svc__kernel"": ""rbf""}",0.9783926371084629,0.007987470986031388,6
+Digits,RBF,"{""svc__C"": 1, ""svc__gamma"": 0.1, ""svc__kernel"": ""rbf""}",0.9357182241774226,0.011215206242791698,12
+Digits,RBF,"{""svc__C"": 1, ""svc__gamma"": 1, ""svc__kernel"": ""rbf""}",0.07495002343081292,0.03425396982898864,19
+Digits,RBF,"{""svc__C"": 10, ""svc__gamma"": ""scale"", ""svc__kernel"": ""rbf""}",0.9798243736631107,0.006286205755108985,2
+Digits,RBF,"{""svc__C"": 10, ""svc__gamma"": 0.001, ""svc__kernel"": ""rbf""}",0.9755887941877669,0.013420531898192034,7
+Digits,RBF,"{""svc__C"": 10, ""svc__gamma"": 0.01, ""svc__kernel"": ""rbf""}",0.9791353703388832,0.005347704548208132,4
+Digits,RBF,"{""svc__C"": 10, ""svc__gamma"": 0.1, ""svc__kernel"": ""rbf""}",0.936943869728694,0.01221075078229604,10
+Digits,RBF,"{""svc__C"": 10, ""svc__gamma"": 1, ""svc__kernel"": ""rbf""}",0.10030484388662549,0.027716252905523785,17
+Digits,RBF,"{""svc__C"": 100, ""svc__gamma"": ""scale"", ""svc__kernel"": ""rbf""}",0.9798243736631107,0.006286205755108985,2
+Digits,RBF,"{""svc__C"": 100, ""svc__gamma"": 0.001, ""svc__kernel"": ""rbf""}",0.9755515673285216,0.004840700130106118,8
+Digits,RBF,"{""svc__C"": 100, ""svc__gamma"": 0.01, ""svc__kernel"": ""rbf""}",0.9791353703388832,0.005347704548208132,4
+Digits,RBF,"{""svc__C"": 100, ""svc__gamma"": 0.1, ""svc__kernel"": ""rbf""}",0.936943869728694,0.01221075078229604,10
+Digits,RBF,"{""svc__C"": 100, ""svc__gamma"": 1, ""svc__kernel"": ""rbf""}",0.10030484388662549,0.027716252905523785,17
+Breast Cancer,linear,"{""svc__C"": 0.01, ""svc__kernel"": ""linear""}",0.9688846516403895,0.01236277902939793,2
+Breast Cancer,linear,"{""svc__C"": 0.1, ""svc__kernel"": ""linear""}",0.9738525011283627,0.011930809523246868,1
+Breast Cancer,linear,"{""svc__C"": 1, ""svc__kernel"": ""linear""}",0.9622503780757267,0.017585489653667314,4
+Breast Cancer,linear,"{""svc__C"": 10, ""svc__kernel"": ""linear""}",0.9623712708206519,0.02284164865915127,3
+Breast Cancer,linear,"{""svc__C"": 100, ""svc__kernel"": ""linear""}",0.939206373042673,0.015843049807852824,5
+Breast Cancer,polynomial,"{""svc__C"": 0.1, ""svc__degree"": 2, ""svc__gamma"": ""scale"", ""svc__kernel"": ""poly""}",0.636376423832759,0.042024390973203485,22
+Breast Cancer,polynomial,"{""svc__C"": 0.1, ""svc__degree"": 2, ""svc__gamma"": 0.001, ""svc__kernel"": ""poly""}",0.38513513513513514,0.0,30
+Breast Cancer,polynomial,"{""svc__C"": 0.1, ""svc__degree"": 2, ""svc__gamma"": 0.01, ""svc__kernel"": ""poly""}",0.4662249035232901,0.052654272201164184,26
+Breast Cancer,polynomial,"{""svc__C"": 0.1, ""svc__degree"": 2, ""svc__gamma"": 0.1, ""svc__kernel"": ""poly""}",0.7694074559753249,0.03532236039216039,16
+Breast Cancer,polynomial,"{""svc__C"": 0.1, ""svc__degree"": 3, ""svc__gamma"": ""scale"", ""svc__kernel"": ""poly""}",0.8071184853066411,0.019870026584118725,10
+Breast Cancer,polynomial,"{""svc__C"": 0.1, ""svc__degree"": 3, ""svc__gamma"": 0.001, ""svc__kernel"": ""poly""}",0.38513513513513514,0.0,30
+Breast Cancer,polynomial,"{""svc__C"": 0.1, ""svc__degree"": 3, ""svc__gamma"": 0.01, ""svc__kernel"": ""poly""}",0.4806927282449401,0.07132349056040778,25
+Breast Cancer,polynomial,"{""svc__C"": 0.1, ""svc__degree"": 3, ""svc__gamma"": 0.1, ""svc__kernel"": ""poly""}",0.9183479557060192,0.028134145613882697,4
+Breast Cancer,polynomial,"{""svc__C"": 0.1, ""svc__degree"": 4, ""svc__gamma"": ""scale"", ""svc__kernel"": ""poly""}",0.6518282531471227,0.0574523715737326,20
+Breast Cancer,polynomial,"{""svc__C"": 0.1, ""svc__degree"": 4, ""svc__gamma"": 0.001, ""svc__kernel"": ""poly""}",0.38513513513513514,0.0,30
+Breast Cancer,polynomial,"{""svc__C"": 0.1, ""svc__degree"": 4, ""svc__gamma"": 0.01, ""svc__kernel"": ""poly""}",0.43151967757230913,0.056809230461774406,28
+Breast Cancer,polynomial,"{""svc__C"": 0.1, ""svc__degree"": 4, ""svc__gamma"": 0.1, ""svc__kernel"": ""poly""}",0.7758589764170571,0.03112113894348987,14
+Breast Cancer,polynomial,"{""svc__C"": 1, ""svc__degree"": 2, ""svc__gamma"": ""scale"", ""svc__kernel"": ""poly""}",0.773924818759323,0.02683642645910098,15
+Breast Cancer,polynomial,"{""svc__C"": 1, ""svc__degree"": 2, ""svc__gamma"": 0.001, ""svc__kernel"": ""poly""}",0.38513513513513514,0.0,30
+Breast Cancer,polynomial,"{""svc__C"": 1, ""svc__degree"": 2, ""svc__gamma"": 0.01, ""svc__kernel"": ""poly""}",0.6259091854424412,0.04627340775037387,23
+Breast Cancer,polynomial,"{""svc__C"": 1, ""svc__degree"": 2, ""svc__gamma"": 0.1, ""svc__kernel"": ""poly""}",0.8448254261293957,0.03787919246884468,7
+Breast Cancer,polynomial,"{""svc__C"": 1, ""svc__degree"": 3, ""svc__gamma"": ""scale"", ""svc__kernel"": ""poly""}",0.8804704170876528,0.04084039645039688,5
+Breast Cancer,polynomial,"{""svc__C"": 1, ""svc__degree"": 3, ""svc__gamma"": 0.001, ""svc__kernel"": ""poly""}",0.38513513513513514,0.0,30
+Breast Cancer,polynomial,"{""svc__C"": 1, ""svc__degree"": 3, ""svc__gamma"": 0.01, ""svc__kernel"": ""poly""}",0.6588896181631908,0.04212936385569442,19
+Breast Cancer,polynomial,"{""svc__C"": 1, ""svc__degree"": 3, ""svc__gamma"": 0.1, ""svc__kernel"": ""poly""}",0.9590094123680434,0.02291131879480443,1
+Breast Cancer,polynomial,"{""svc__C"": 1, ""svc__degree"": 4, ""svc__gamma"": ""scale"", ""svc__kernel"": ""poly""}",0.7575126955976366,0.027739257286728634,18
+Breast Cancer,polynomial,"{""svc__C"": 1, ""svc__degree"": 4, ""svc__gamma"": 0.001, ""svc__kernel"": ""poly""}",0.38513513513513514,0.0,30
+Breast Cancer,polynomial,"{""svc__C"": 1, ""svc__degree"": 4, ""svc__gamma"": 0.01, ""svc__kernel"": ""poly""}",0.5439044478415637,0.0544005182349819,24
+Breast Cancer,polynomial,"{""svc__C"": 1, ""svc__degree"": 4, ""svc__gamma"": 0.1, ""svc__kernel"": ""poly""}",0.7847518865619724,0.022074404868505655,13
+Breast Cancer,polynomial,"{""svc__C"": 10, ""svc__degree"": 2, ""svc__gamma"": ""scale"", ""svc__kernel"": ""poly""}",0.8405021724108692,0.04551224983496594,8
+Breast Cancer,polynomial,"{""svc__C"": 10, ""svc__degree"": 2, ""svc__gamma"": 0.001, ""svc__kernel"": ""poly""}",0.4662249035232901,0.052654272201164184,26
+Breast Cancer,polynomial,"{""svc__C"": 10, ""svc__degree"": 2, ""svc__gamma"": 0.01, ""svc__kernel"": ""poly""}",0.7694074559753249,0.03532236039216039,16
+Breast Cancer,polynomial,"{""svc__C"": 10, ""svc__degree"": 2, ""svc__gamma"": 0.1, ""svc__kernel"": ""poly""}",0.8564006473048057,0.04070423333795263,6
+Breast Cancer,polynomial,"{""svc__C"": 10, ""svc__degree"": 3, ""svc__gamma"": ""scale"", ""svc__kernel"": ""poly""}",0.9540037235896717,0.026514367832763102,3
+Breast Cancer,polynomial,"{""svc__C"": 10, ""svc__degree"": 3, ""svc__gamma"": 0.001, ""svc__kernel"": ""poly""}",0.39137341423055705,0.0124765581908439,29
+Breast Cancer,polynomial,"{""svc__C"": 10, ""svc__degree"": 3, ""svc__gamma"": 0.01, ""svc__kernel"": ""poly""}",0.8355982722798989,0.033876146626765205,9
+Breast Cancer,polynomial,"{""svc__C"": 10, ""svc__degree"": 3, ""svc__gamma"": 0.1, ""svc__kernel"": ""poly""}",0.9576616612406721,0.03020665067060235,2
+Breast Cancer,polynomial,"{""svc__C"": 10, ""svc__degree"": 4, ""svc__gamma"": ""scale"", ""svc__kernel"": ""poly""}",0.7848149716390763,0.031113517165292835,12
+Breast Cancer,polynomial,"{""svc__C"": 10, ""svc__degree"": 4, ""svc__gamma"": 0.001, ""svc__kernel"": ""poly""}",0.38513513513513514,0.0,30
+Breast Cancer,polynomial,"{""svc__C"": 10, ""svc__degree"": 4, ""svc__gamma"": 0.01, ""svc__kernel"": ""poly""}",0.6429508048348367,0.06474742083242269,21
+Breast Cancer,polynomial,"{""svc__C"": 10, ""svc__degree"": 4, ""svc__gamma"": 0.1, ""svc__kernel"": ""poly""}",0.7947312782570835,0.06373070131583605,11
+Breast Cancer,RBF,"{""svc__C"": 0.1, ""svc__gamma"": ""scale"", ""svc__kernel"": ""rbf""}",0.9377145618934251,0.018035401330066425,13
+Breast Cancer,RBF,"{""svc__C"": 0.1, ""svc__gamma"": 0.001, ""svc__kernel"": ""rbf""}",0.6350335101816575,0.03618900651850837,16
+Breast Cancer,RBF,"{""svc__C"": 0.1, ""svc__gamma"": 0.01, ""svc__kernel"": ""rbf""}",0.9420777052286757,0.014346509073382314,10
+Breast Cancer,RBF,"{""svc__C"": 0.1, ""svc__gamma"": 0.1, ""svc__kernel"": ""rbf""}",0.9341348980971171,0.015686790810568795,15
+Breast Cancer,RBF,"{""svc__C"": 0.1, ""svc__gamma"": 1, ""svc__kernel"": ""rbf""}",0.38513513513513514,0.0,20
+Breast Cancer,RBF,"{""svc__C"": 1, ""svc__gamma"": ""scale"", ""svc__kernel"": ""rbf""}",0.9669402274244406,0.015965597957213588,6
+Breast Cancer,RBF,"{""svc__C"": 1, ""svc__gamma"": 0.001, ""svc__kernel"": ""rbf""}",0.9389727220662113,0.022759500067214514,12
+Breast Cancer,RBF,"{""svc__C"": 1, ""svc__gamma"": 0.01, ""svc__kernel"": ""rbf""}",0.9690407749147297,0.01628269880928693,2
+Breast Cancer,RBF,"{""svc__C"": 1, ""svc__gamma"": 0.1, ""svc__kernel"": ""rbf""}",0.9533230330206756,0.012853369084693056,9
+Breast Cancer,RBF,"{""svc__C"": 1, ""svc__gamma"": 1, ""svc__kernel"": ""rbf""}",0.39761169332597907,0.015280600656854788,19
+Breast Cancer,RBF,"{""svc__C"": 10, ""svc__gamma"": ""scale"", ""svc__kernel"": ""rbf""}",0.9670861669558555,0.013638400817014744,5
+Breast Cancer,RBF,"{""svc__C"": 10, ""svc__gamma"": 0.001, ""svc__kernel"": ""rbf""}",0.9687576270297031,0.022824218062947328,4
+Breast Cancer,RBF,"{""svc__C"": 10, ""svc__gamma"": 0.01, ""svc__kernel"": ""rbf""}",0.9738878509919948,0.01767667524460028,1
+Breast Cancer,RBF,"{""svc__C"": 10, ""svc__gamma"": 0.1, ""svc__kernel"": ""rbf""}",0.9375316134071167,0.023718217533153528,14
+Breast Cancer,RBF,"{""svc__C"": 10, ""svc__gamma"": 1, ""svc__kernel"": ""rbf""}",0.40977796919088505,0.022846954556997954,17
+Breast Cancer,RBF,"{""svc__C"": 100, ""svc__gamma"": ""scale"", ""svc__kernel"": ""rbf""}",0.9649773698083726,0.02433166948454157,7
+Breast Cancer,RBF,"{""svc__C"": 100, ""svc__gamma"": 0.001, ""svc__kernel"": ""rbf""}",0.9690367097532413,0.012363229767838463,3
+Breast Cancer,RBF,"{""svc__C"": 100, ""svc__gamma"": 0.01, ""svc__kernel"": ""rbf""}",0.9623737480012056,0.013461266240269934,8
+Breast Cancer,RBF,"{""svc__C"": 100, ""svc__gamma"": 0.1, ""svc__kernel"": ""rbf""}",0.9397761652469934,0.024625909890982654,11
+Breast Cancer,RBF,"{""svc__C"": 100, ""svc__gamma"": 1, ""svc__kernel"": ""rbf""}",0.40977796919088505,0.022846954556997954,17

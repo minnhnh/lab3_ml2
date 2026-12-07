@@ -119,4 +119,14 @@ lab3_ml2/
 └── README.md
 ```
 
-Hiện tại repository mới chứa kế hoạch và cấu trúc ban đầu, chưa có kết quả thực nghiệm.
+## Phần SVM đã hoàn thành
+
+Phần của Nguyễn Hoàng Anh được triển khai trong [`notebooks/svm_classification.ipynb`](notebooks/svm_classification.ipynb), với pipeline có thể chạy lại tại [`src/svm_analysis.py`](src/svm_analysis.py). Kết quả, hình và phần nội dung báo cáo tiếng Việt nằm trong `outputs/` và [`report/SVM_REPORT.md`](report/SVM_REPORT.md).
+
+Từ thư mục gốc repo, cài thư viện trong môi trường Python rồi chạy:
+
+```bash
+python src/svm_analysis.py
+```
+
+Pipeline dùng chung train/test split 80/20, seed 42 và stratified 5-fold CV; scaler được fit bên trong pipeline của từng fold để tránh data leakage. Dữ liệu lấy trực tiếp từ scikit-learn.
