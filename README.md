@@ -119,4 +119,22 @@ lab3_ml2/
 └── README.md
 ```
 
-Hiện tại repository mới chứa kế hoạch và cấu trúc ban đầu, chưa có kết quả thực nghiệm.
+## Phần SVM đã hoàn thành
+
+Phần của Nguyễn Hoàng Anh được triển khai trong [`notebooks/svm_classification.ipynb`](notebooks/svm_classification.ipynb), với pipeline có thể chạy lại tại [`src/svm_analysis.py`](src/svm_analysis.py). Kết quả, hình và phần nội dung báo cáo tiếng Việt nằm trong `outputs/` và [`report/SVM_REPORT.md`](report/SVM_REPORT.md).
+
+Từ thư mục gốc repo, cài thư viện trong môi trường Python rồi chạy:
+
+```bash
+python src/svm_analysis.py
+```
+
+Pipeline dùng chung train/test split 80/20, seed 42 và stratified 5-fold CV; scaler được fit bên trong pipeline của từng fold để tránh data leakage. Dữ liệu lấy trực tiếp từ scikit-learn.
+
+## Phần KNN của Nguyễn Hoàng Minh
+
+Các thí nghiệm KNN nằm trong `src/run_knn_*.py` và `src/select_knn_final_config.py`. Phần viết để ghép báo cáo nằm ở [`report/KNN_SECTION_DRAFT.md`](report/KNN_SECTION_DRAFT.md). Bảng kết quả và hình đã lưu trong `outputs/tables/` và `outputs/figures/`.
+
+KNN dùng chỉ số train/test đã lưu ở `outputs/tables/data_split_indices.csv`. Sau khi chọn k, cách scale và số chiều bằng 5-fold CV trên train, cấu hình được khóa tại `outputs/knn_final_config.json`. LOOCV chạy trên cấu hình này; test chỉ dùng cho lần đánh giá cuối.
+
+Chạy lại từng bước từ thư mục gốc repo bằng `python -m src.run_knn_scaling`, `python -m src.run_knn_pca`, `python -m src.run_knn_svd`, `python -m src.select_knn_final_config`, `python -m src.run_knn_loocv`, rồi `python -m src.run_knn_final_test`.

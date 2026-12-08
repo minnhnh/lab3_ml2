@@ -1,0 +1,7 @@
+dataset,kernel,best_params,best_cv_macro_f1,cv_folds,refit_seconds
+Digits,linear,"{""C"": 0.1, ""kernel"": ""linear""}",0.979712355264159,5,0.04517722129821777
+Digits,polynomial,"{""C"": 0.1, ""degree"": 3, ""gamma"": 0.1, ""kernel"": ""poly""}",0.9833399785466133,5,0.08484935760498047
+Digits,RBF,"{""C"": 1, ""gamma"": ""scale"", ""kernel"": ""rbf""}",0.9812108421021921,5,0.0864710807800293
+Breast Cancer,linear,"{""C"": 0.1, ""kernel"": ""linear""}",0.9738525011283627,5,0.0041162967681884766
+Breast Cancer,polynomial,"{""C"": 1, ""degree"": 3, ""gamma"": 0.1, ""kernel"": ""poly""}",0.9590094123680434,5,0.004845857620239258
+Breast Cancer,RBF,"{""C"": 10, ""gamma"": 0.01, ""kernel"": ""rbf""}",0.9738878509919948,5,0.0043184757232666016
