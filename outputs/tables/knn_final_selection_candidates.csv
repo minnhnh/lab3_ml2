@@ -1,0 +1,7 @@
+dataset,representation,scaling,dimensions,selected_k,mean_explained_variance_ratio,out_of_fold_predictions,out_of_fold_errors,pooled_accuracy,pooled_classification_error,test_set_used,representation_rank,cv_rank,selected_final
+digits,svd,none,30,1,0.9596457347148674,1437,17,0.988169798190675,0.0118302018093249,False,2,1,True
+digits,pca,none,30,1,0.9597281229838686,1437,18,0.9874739039665972,0.0125260960334029,False,1,2,False
+digits,full,none,64,5,,1437,18,0.9874739039665972,0.0125260960334029,False,0,3,False
+breast_cancer,svd,minmax,5,7,0.8696876033144317,455,10,0.978021978021978,0.0219780219780219,False,2,1,True
+breast_cancer,pca,minmax,5,11,0.8816399325745939,455,11,0.9758241758241758,0.0241758241758241,False,1,2,False
+breast_cancer,full,minmax,30,7,,455,12,0.9736263736263736,0.0263736263736263,False,0,3,False

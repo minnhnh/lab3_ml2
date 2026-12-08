@@ -1,0 +1,26 @@
+{
+  "digits": {
+    "scaling": "none",
+    "representation": "svd",
+    "n_components": 30,
+    "n_neighbors": 1,
+    "weights": "uniform",
+    "distance_metric": "euclidean",
+    "minkowski_p": 2,
+    "svd_algorithm": "randomized",
+    "svd_n_iter": 10,
+    "random_state": 42
+  },
+  "breast_cancer": {
+    "scaling": "minmax",
+    "representation": "svd",
+    "n_components": 5,
+    "n_neighbors": 7,
+    "weights": "uniform",
+    "distance_metric": "euclidean",
+    "minkowski_p": 2,
+    "svd_algorithm": "randomized",
+    "svd_n_iter": 10,
+    "random_state": 42
+  }
+}

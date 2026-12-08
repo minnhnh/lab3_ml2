@@ -1,0 +1,3 @@
+dataset,full_scaling,full_k,full_features,full_out_of_fold_errors,full_pooled_accuracy,pca_scaling,pca_components,pca_k,pca_mean_explained_variance_ratio,pca_out_of_fold_errors,pca_pooled_accuracy,pca_error_difference,test_set_used
+digits,none,5,64,18,0.9874739039665972,none,30,1,0.9597281229838686,18,0.9874739039665971,0,False
+breast_cancer,minmax,7,30,12,0.9736263736263736,minmax,5,11,0.8816399325745939,11,0.9758241758241758,-1,False

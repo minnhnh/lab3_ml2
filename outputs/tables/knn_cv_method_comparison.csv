@@ -1,0 +1,5 @@
+dataset,cv_method,folds,predictions,errors,accuracy,classification_error,runtime_seconds,mean_seconds_per_fold,scaling,representation,n_components,n_neighbors,parameters_tuned_inside_cv,test_set_used,runtime_ratio_vs_5fold,error_difference_vs_5fold
+digits,stratified_5fold,5,1437,17,0.988169798190675,0.011830201809324982,0.12331049999920651,0.024281739999423735,none,svd,30,1,False,False,1.0,0.0
+digits,loocv,1437,1437,15,0.9895615866388309,0.010438413361169102,22.72675010000239,0.015771688865655074,none,svd,30,1,False,False,184.305068101651,-0.0013917884481558802
+breast_cancer,stratified_5fold,5,455,10,0.978021978021978,0.02197802197802198,0.047505500006082,0.009250260001863353,minmax,svd,5,7,False,False,1.0,0.0
+breast_cancer,loocv,455,455,13,0.9714285714285714,0.02857142857142857,3.538459600000351,0.007734574285811735,minmax,svd,5,7,False,False,74.48526169701049,0.006593406593406591
