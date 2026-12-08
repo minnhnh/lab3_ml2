@@ -169,14 +169,12 @@ def save_pca_visualizations(datasets: dict[str, dict[str, Any]]) -> pd.DataFrame
     rows: list[dict[str, Any]] = []
     fig, axes = plt.subplots(1, 2, figsize=(13, 5), constrained_layout=True)
     for ax, (dataset_name, data) in zip(axes, datasets.items()):
-        X_train, X_test, y_train, y_test = make_split(data)
+        X_train, _, y_train, _ = make_split(data)
         scaler = StandardScaler().fit(X_train)
         train_scaled = scaler.transform(X_train)
-        test_scaled = scaler.transform(X_test)
         pca = PCA(n_components=2, random_state=RANDOM_STATE).fit(train_scaled)
         train_pc = pca.transform(train_scaled)
-        test_pc = pca.transform(test_scaled)
-        for label in np.unique(data["y"]):
+        for label in np.unique(y_train):
             mask = y_train == label
             ax.scatter(
                 train_pc[mask, 0],
@@ -184,18 +182,6 @@ def save_pca_visualizations(datasets: dict[str, dict[str, Any]]) -> pd.DataFrame
                 s=14 if dataset_name == "Digits" else 24,
                 alpha=0.55,
                 label=data["class_names"][int(label)],
-            )
-        # Show held-out points as small unfilled marks; they are never used to fit PCA.
-        for label in np.unique(data["y"]):
-            mask = y_test == label
-            ax.scatter(
-                test_pc[mask, 0],
-                test_pc[mask, 1],
-                s=18 if dataset_name == "Digits" else 28,
-                facecolors="none",
-                edgecolors="black",
-                linewidths=0.4,
-                alpha=0.6,
             )
         ratio = pca.explained_variance_ratio_
         ax.set_title(f"{dataset_name}\nPC1+PC2 explain {ratio.sum():.1%} of variance")
@@ -212,7 +198,7 @@ def save_pca_visualizations(datasets: dict[str, dict[str, Any]]) -> pd.DataFrame
                 "pca_fit_samples": len(y_train),
             }
         )
-    fig.suptitle("PCA projections (PCA fitted on training split only)")
+    fig.suptitle("PCA projections of training samples")
     fig.savefig(FIGURES / "svm_pca_projections.png", dpi=180)
     plt.close(fig)
     frame = pd.DataFrame(rows)
@@ -321,7 +307,6 @@ def run_experiments() -> dict[str, pd.DataFrame]:
     FIGURES.mkdir(parents=True, exist_ok=True)
     TABLES.mkdir(parents=True, exist_ok=True)
     datasets = load_datasets()
-    class_distribution = save_class_distribution(datasets)
     pca_summary = save_pca_visualizations(datasets)
 
     cv = StratifiedKFold(n_splits=N_SPLITS, shuffle=True, random_state=RANDOM_STATE)
@@ -334,7 +319,7 @@ def run_experiments() -> dict[str, pd.DataFrame]:
     best_estimators: dict[str, Pipeline] = {}
 
     for dataset_name, data in datasets.items():
-        X_train, X_test, y_train, y_test = make_split(data)
+        X_train, _, y_train, _ = make_split(data)
         for kernel_name, grid in param_grids.items():
             search = GridSearchCV(
                 estimator=Pipeline([("scaler", StandardScaler()), ("svc", SVC())]),
@@ -362,11 +347,7 @@ def run_experiments() -> dict[str, pd.DataFrame]:
                     }
                 )
 
-            estimator = search.best_estimator_
-            best_estimators[dataset_name + "|" + kernel_name] = estimator
-            predict_start = time.perf_counter()
-            y_pred = estimator.predict(X_test)
-            predict_seconds = time.perf_counter() - predict_start
+            best_estimators[dataset_name + "|" + kernel_name] = search.best_estimator_
             best_params = {key.replace("svc__", ""): value for key, value in search.best_params_.items()}
             best_rows.append(
                 {
@@ -378,16 +359,46 @@ def run_experiments() -> dict[str, pd.DataFrame]:
                     "refit_seconds": search.refit_time_,
                 }
             )
+
+    # The required multiclass strategy comparison uses the Digits model selected
+    # from the training-only CV results above. Both wrappers use the same kernel
+    # and hyperparameters to make the strategy comparison interpretable.
+    digits_data = datasets["Digits"]
+    selected_kernel = max(
+        param_grids,
+        key=lambda kernel: next(
+            row["best_cv_macro_f1"]
+            for row in best_rows
+            if row["dataset"] == "Digits" and row["kernel"] == kernel
+        ),
+    )
+    selected_estimator = best_estimators["Digits|" + selected_kernel]
+    base_svc = selected_estimator.named_steps["svc"]
+
+    # All kernel settings and the Digits multiclass base model are now locked.
+    # Inspect the held-out labels and evaluate each model only from this point.
+    class_distribution = save_class_distribution(datasets)
+    for dataset_name, data in datasets.items():
+        _, X_test, _, y_test = make_split(data)
+        for kernel_name in param_grids:
+            chosen = next(
+                row for row in best_rows
+                if row["dataset"] == dataset_name and row["kernel"] == kernel_name
+            )
+            estimator = best_estimators[dataset_name + "|" + kernel_name]
+            predict_start = time.perf_counter()
+            y_pred = estimator.predict(X_test)
+            predict_seconds = time.perf_counter() - predict_start
             row = metric_row(
                 dataset_name,
                 f"{kernel_name} (CV-selected)",
                 y_test,
                 y_pred,
-                search.refit_time_,
+                chosen["refit_seconds"],
                 predict_seconds,
             )
-            row["selected_params"] = json.dumps(best_params, sort_keys=True, default=str)
-            row["cv_macro_f1"] = search.best_score_
+            row["selected_params"] = chosen["best_params"]
+            row["cv_macro_f1"] = chosen["best_cv_macro_f1"]
             test_rows.append(row)
             predictions[(dataset_name, kernel_name)] = (y_test, y_pred, data["class_names"])
             report = classification_report(
@@ -409,25 +420,11 @@ def run_experiments() -> dict[str, pd.DataFrame]:
                         }
                     )
             print(
-                f"{dataset_name} | {kernel_name}: best CV macro-F1={search.best_score_:.4f}, "
-                f"test accuracy={accuracy_score(y_test, y_pred):.4f}, params={best_params}"
+                f"{dataset_name} | {kernel_name}: best CV macro-F1={chosen['best_cv_macro_f1']:.4f}, "
+                f"test accuracy={accuracy_score(y_test, y_pred):.4f}, params={chosen['best_params']}"
             )
 
-    # The required multiclass strategy comparison uses the Digits model selected
-    # from the training-only CV results above. Both wrappers use the same kernel
-    # and hyperparameters to make the strategy comparison interpretable.
-    digits_data = datasets["Digits"]
     X_train, X_test, y_train, y_test = make_split(digits_data)
-    selected_kernel = max(
-        param_grids,
-        key=lambda kernel: next(
-            row["best_cv_macro_f1"]
-            for row in best_rows
-            if row["dataset"] == "Digits" and row["kernel"] == kernel
-        ),
-    )
-    selected_estimator = best_estimators["Digits|" + selected_kernel]
-    base_svc = selected_estimator.named_steps["svc"]
     multiclass_rows: list[dict[str, Any]] = []
     for strategy_name, wrapper in (
         ("One-vs-One", OneVsOneClassifier),

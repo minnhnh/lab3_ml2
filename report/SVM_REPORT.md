@@ -27,7 +27,7 @@ Macro F1 được dùng để chọn mô hình nhằm cho mỗi lớp trọng s�
 
 ## Phân tích và trực quan hóa
 
-Biểu đồ PCA được tạo sau khi standardize dữ liệu. Scaler và PCA chỉ được fit trên training split; test points được chiếu bằng cùng phép biến đổi đã fit. Hai thành phần đầu giải thích 21,7% phương sai của Digits và 63,4% của Breast Cancer. Trong hình, các chữ số chồng lấn mạnh ở phép chiếu 2D; hai lớp Breast Cancer có xu hướng tách nhau rõ hơn nhưng vẫn có vùng giao nhau.
+Biểu đồ PCA chỉ dùng training split. Scaler và PCA đều được fit trên phần dữ liệu này, sau đó các mẫu train được chiếu lên hai thành phần đầu. Hai thành phần này giải thích 21,7% phương sai của Digits và 63,4% của Breast Cancer. Trong hình, các chữ số chồng lấn mạnh ở phép chiếu 2D; hai lớp Breast Cancer có xu hướng tách nhau rõ hơn nhưng vẫn có vùng giao nhau.
 
 PCA hai chiều làm mất phần lớn thông tin của Digits nên chỉ hỗ trợ quan sát, không chứng minh dữ liệu không thể phân tách tuyến tính trong 64 chiều ban đầu. Kết quả linear SVM trên toàn bộ feature cho thấy một ranh giới tuyến tính vẫn phân loại tốt cả hai dataset.
 
